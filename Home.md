@@ -1,1 +1,1 @@
-You can check how to run the server locally [#/Running-the-Jabber-IO-server-locally](here).
+You can check how to run the server locally [here](#/Running-the-Jabber-IO-server-locally).
