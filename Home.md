@@ -1,1 +1,1 @@
-Welcome to the ChatIO wiki!
+You can check how to run the server locally [#/Running-the-Jabber-IO-server-locally](here).
