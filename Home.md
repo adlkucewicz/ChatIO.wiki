@@ -1,1 +1,1 @@
-You can check how to run the server locally [here](#/Running-the-Jabber-IO-server-locally).
+You can check how to run the server locally [here](https://github.com/adlkucewicz/ChatIO/wiki/Running-the-Jabber-IO-server-locally).
